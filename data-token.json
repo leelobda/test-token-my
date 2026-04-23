@@ -1,0 +1,52 @@
+{
+  "global": {
+    "white": {
+      "value": "#fff",
+      "type": "color"
+    },
+    "black": {
+      "value": "#000",
+      "type": "color"
+    },
+    "red": {
+      "value": "#f00",
+      "type": "color"
+    }
+  },
+  "light": {
+    "primary": {
+      "value": "{white}",
+      "type": "color"
+    },
+    "scondary": {
+      "value": "{black}",
+      "type": "color"
+    },
+    "space-8": {
+      "value": "8",
+      "type": "spacing"
+    },
+    "radius-8": {
+      "value": "8",
+      "type": "borderRadius"
+    }
+  },
+  "dark": {
+    "primary": {
+      "value": "{black}",
+      "type": "color"
+    },
+    "scondary": {
+      "value": "{white}",
+      "type": "color"
+    }
+  },
+  "$themes": [],
+  "$metadata": {
+    "tokenSetOrder": [
+      "global",
+      "light",
+      "dark"
+    ]
+  }
+}
